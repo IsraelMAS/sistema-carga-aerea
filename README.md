@@ -1,5 +1,7 @@
 # Sistema de Carga Aérea
 
+> 📄 **Documentación técnica (formato CIBERTEC):** [docs/Documentacion_Tecnica.pdf](docs/Documentacion_Tecnica.pdf) — requerimientos, historias de usuario, arquitectura, modelo de datos, API, seguridad, plan de pruebas y despliegue.
+
 Aplicación web para administrar usuarios, vuelos, encomiendas y operaciones de carga aérea. El proyecto está organizado como un **monorepo** que integra un backend REST desarrollado con Spring Boot y un frontend desarrollado con Angular.
 
 ## Funcionalidades principales
